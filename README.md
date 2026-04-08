@@ -1,4 +1,4 @@
-![Avatar](https://cdn.coccoc.com/news_feed/20260407/14278756647889259207.jpg)
+![Avatar](https://cdn-media.sforum.vn/storage/app/media/anh-dep-37.jpg)
 ## Lê Giáp Hùng
 **Ngày sinh:** 27/04/2003
 
